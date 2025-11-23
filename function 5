@@ -1,0 +1,22 @@
+// Üç ədədin ortalamasını tapan proqram qurun.  
+#include <iostream>
+using namespace std;
+
+
+void ortalamaTap(int a, int b, int c) {
+  
+    double cavab = (a + b + c) / 3.0;
+    cout << "Ortalama: " << cavab << endl;
+}
+
+int main() {
+    int x, y, z;
+
+    cout << "3 eded daxil edin: ";
+    cin >> x >> y >> z;
+
+    
+    ortalamaTap(x, y, z);
+
+    return 0;
+}
